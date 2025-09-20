@@ -1,0 +1,213 @@
+{
+  "menu_statistics": {
+    "overview": {
+      "total_items": 10,
+      "average_price": "$10.83",
+      "price_range": {
+        "min": "$3.95",
+        "max": "$12.95",
+        "median": "$11.85"
+      },
+      "categories_count": 5
+    },
+    "category_breakdown": {
+      "Entree": {
+        "count": 5,
+        "percentage": 50.0,
+        "average_price": "$12.38",
+        "price_range": {
+          "min": "$11.95",
+          "max": "$12.95"
+        },
+        "items": [
+          "General Tso's Chicken",
+          "Kung Pao Chicken", 
+          "Orange Chicken",
+          "Beef with Broccoli",
+          "Sesame Chicken"
+        ]
+      },
+      "Appetizer": {
+        "count": 2,
+        "percentage": 20.0,
+        "average_price": "$5.38",
+        "price_range": {
+          "min": "$4.25",
+          "max": "$6.50"
+        },
+        "items": [
+          "Vegetable Spring Rolls",
+          "Crab Rangoon"
+        ]
+      },
+      "Rice": {
+        "count": 1,
+        "percentage": 10.0,
+        "average_price": "$9.95",
+        "price_range": {
+          "min": "$9.95",
+          "max": "$9.95"
+        },
+        "items": [
+          "Pork Fried Rice"
+        ]
+      },
+      "Noodles": {
+        "count": 1,
+        "percentage": 10.0,
+        "average_price": "$11.75",
+        "price_range": {
+          "min": "$11.75",
+          "max": "$11.75"
+        },
+        "items": [
+          "Shrimp Lo Mein"
+        ]
+      },
+      "Soup": {
+        "count": 1,
+        "percentage": 10.0,
+        "average_price": "$3.95",
+        "price_range": {
+          "min": "$3.95",
+          "max": "$3.95"
+        },
+        "items": [
+          "Hot and Sour Soup"
+        ]
+      }
+    },
+    "price_tiers": {
+      "budget": {
+        "range": "$3.95 - $6.50",
+        "count": 3,
+        "items": [
+          "Hot and Sour Soup",
+          "Vegetable Spring Rolls",
+          "Crab Rangoon"
+        ]
+      },
+      "mid_range": {
+        "range": "$9.95 - $11.95",
+        "count": 4,
+        "items": [
+          "Pork Fried Rice",
+          "Shrimp Lo Mein",
+          "General Tso's Chicken",
+          "Orange Chicken"
+        ]
+      },
+      "premium": {
+        "range": "$12.25 - $12.95",
+        "count": 3,
+        "items": [
+          "Kung Pao Chicken",
+          "Beef with Broccoli",
+          "Sesame Chicken"
+        ]
+      }
+    },
+    "ingredient_analysis": {
+      "most_common_proteins": [
+        "chicken",
+        "beef",
+        "pork",
+        "shrimp",
+        "crab"
+      ],
+      "most_common_vegetables": [
+        "broccoli",
+        "carrots",
+        "mushrooms",
+        "cabbage",
+        "peas"
+      ],
+      "sauce_types": [
+        "sweet and tangy",
+        "spicy garlic",
+        "sweet orange",
+        "savory brown",
+        "sweet sesame",
+        "sweet and sour"
+      ],
+      "cooking_methods": [
+        "stir-fried",
+        "fried",
+        "steamed"
+      ]
+    },
+    "dietary_insights": {
+      "vegetarian_options": 2,
+      "vegetarian_items": [
+        "Vegetable Spring Rolls",
+        "Hot and Sour Soup"
+      ],
+      "seafood_options": 2,
+      "seafood_items": [
+        "Shrimp Lo Mein",
+        "Crab Rangoon"
+      ],
+      "pork_options": 1,
+      "pork_items": [
+        "Pork Fried Rice"
+      ]
+    },
+    "popularity_indicators": {
+      "best_sellers": [
+        "General Tso's Chicken",
+        "Orange Chicken",
+        "Kung Pao Chicken"
+      ],
+      "value_options": [
+        "Hot and Sour Soup",
+        "Vegetable Spring Rolls",
+        "Pork Fried Rice"
+      ],
+      "premium_choices": [
+        "Beef with Broccoli",
+        "Sesame Chicken",
+        "Kung Pao Chicken"
+      ]
+    },
+    "seasonal_recommendations": {
+      "winter": [
+        "Hot and Sour Soup",
+        "Beef with Broccoli"
+      ],
+      "summer": [
+        "Orange Chicken",
+        "Vegetable Spring Rolls"
+      ],
+      "all_season": [
+        "General Tso's Chicken",
+        "Pork Fried Rice",
+        "Shrimp Lo Mein"
+      ]
+    },
+    "pairing_suggestions": {
+      "soup_and_appetizer": [
+        "Hot and Sour Soup + Vegetable Spring Rolls",
+        "Hot and Sour Soup + Crab Rangoon"
+      ],
+      "entree_and_side": [
+        "Any Entree + Pork Fried Rice",
+        "Any Entree + Shrimp Lo Mein"
+      ],
+      "complete_meal": [
+        "Hot and Sour Soup + General Tso's Chicken + Pork Fried Rice",
+        "Vegetable Spring Rolls + Beef with Broccoli + Shrimp Lo Mein"
+      ]
+    },
+    "business_metrics": {
+      "menu_diversity_score": 0.8,
+      "price_competitiveness": "competitive",
+      "category_balance": "entree_heavy",
+      "average_prep_time": "15-20 minutes",
+      "profit_margins": {
+        "appetizers": "high",
+        "entrees": "medium",
+        "sides": "medium"
+      }
+    }
+  }
+}

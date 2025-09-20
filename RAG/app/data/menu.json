@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "name": "General Tso's Chicken",
+    "description": "Crispy chunks of chicken stir-fried in a sweet, tangy, and mildly spicy sauce. Served with steamed broccoli.",
+    "price": "$11.95",
+    "category": "Entree"
+  },
+  {
+    "id": "2",
+    "name": "Kung Pao Chicken",
+    "description": "Tender chicken stir-fried with peanuts, dried chili peppers, and vegetables in a spicy garlic sauce.",
+    "price": "$12.50",
+    "category": "Entree"
+  },
+  {
+    "id": "3",
+    "name": "Orange Chicken",
+    "description": "Crispy chicken glazed with a sweet orange-flavored sauce. Served with broccoli and orange slices.",
+    "price": "$12.25",
+    "category": "Entree"
+  },
+  {
+    "id": "4",
+    "name": "Beef with Broccoli",
+    "description": "Sliced beef stir-fried with broccoli in a savory brown sauce.",
+    "price": "$12.95",
+    "category": "Entree"
+  },
+  {
+    "id": "5",
+    "name": "Pork Fried Rice",
+    "description": "Stir-fried rice with roasted pork, eggs, peas, and carrots.",
+    "price": "$9.95",
+    "category": "Rice"
+  },
+  {
+    "id": "6",
+    "name": "Shrimp Lo Mein",
+    "description": "Soft noodles stir-fried with shrimp, vegetables, and savory brown sauce.",
+    "price": "$11.75",
+    "category": "Noodles"
+  },
+  {
+    "id": "7",
+    "name": "Vegetable Spring Rolls",
+    "description": "Two crispy spring rolls filled with cabbage, carrots, and mushrooms. Served with sweet chili sauce.",
+    "price": "$4.25",
+    "category": "Appetizer"
+  },
+  {
+    "id": "8",
+    "name": "Hot and Sour Soup",
+    "description": "A spicy and tangy soup with tofu, mushrooms, bamboo shoots, and egg ribbons.",
+    "price": "$3.95",
+    "category": "Soup"
+  },
+  {
+    "id": "9",
+    "name": "Sesame Chicken",
+    "description": "Fried chicken pieces in a sweet sesame sauce, topped with toasted sesame seeds.",
+    "price": "$12.25",
+    "category": "Entree"
+  },
+  {
+    "id": "10",
+    "name": "Crab Rangoon",
+    "description": "Fried wontons filled with cream cheese and crab meat. Served with sweet and sour sauce.",
+    "price": "$6.50",
+    "category": "Appetizer"
+  }
+]
